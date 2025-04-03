@@ -1,6 +1,6 @@
 # 通信データプロトコル
 
-[Excelシート](https://1drv.ms/x/s!Ap1QA7D_yZ9yjLwx6heJXK6cVo8n1A?e=HPGl00)にも仕様を表でまとめています．
+<a href="https://1drv.ms/x/s!Ap1QA7D_yZ9yjLwx6heJXK6cVo8n1A?e=HPGl00" target="_blank">Excelシート</a>にも仕様を表でまとめています．
 
 ## プロトコルの概要
 
@@ -8,7 +8,7 @@
 データはバイト指向であり，各フィールドは固定長となっています．  
 チェックサムを追加することにより，データの整合性を担保するようにしています．
 
-データ送信側のプログラムは，[PythonのCLIアプリ](https://github.com/Triton-Project/TritonLite-Rev2/tree/main/dev/CLIApp/mainApp)もしくは[Webアプリ](https://triton-project.github.io/Triton-Lite_Console/)が現状存在します．
+データ送信側のプログラムは，[PythonのCLIアプリ](https://github.com/Triton-Project/TritonLite-Rev2/tree/main/dev/CLIApp/mainApp){:target="_blank"}もしくは[Webアプリ](https://triton-project.github.io/Triton-Lite_Console/){:target="_blank"}が現状存在します．
 
 ## データフォーマット
 
